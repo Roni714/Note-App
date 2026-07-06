@@ -1,0 +1,46 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:
+  linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+  url("./assets/red-and-blue-pillars-wallpaper-abstract-background-picjumbo-com.jpeg");
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+
+.main{
+  min-height:100vh;
+  padding:30px;
+}
+
+.header{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.title{
+    font-size: 3.2rem;
+    font-weight: 800;
+    color: white;
+    text-shadow:
+        0 0 10px #ff00cc,
+        0 0 20px #ff00cc,
+        0 0 30px #ff00cc;
+}
+
+.footer{
+  text-align:center;
+  color:white;
+  margin-top:40px;
+  padding:20px;
+  font-size:14px;
+}
